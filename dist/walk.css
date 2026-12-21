@@ -1,0 +1,47 @@
+#visit{display:flex;justify-content:space-between;width:100%;background:#ffcf87;color:#142f2c;margin-top:10px;border-radius:10px}
+#visit:hover{background:#ffe0ae}
+#visit span{font-size:21px}
+#actions button{padding-inline:9px}
+#trail{margin-top:12px;position:relative;font-size:14px;font-variant-numeric:tabular-nums}
+#trace{fill:#6ea596;stroke:#c1e5c8;stroke-width:1.7}
+#trail svg{height:44px;width:100%;display:block;margin-top:5px}
+#progress{width:100%;margin:0;height:23px}
+#edge,#line{stroke-linecap:round;stroke-linejoin:round;fill:none;stroke-dasharray:none}
+#edge{stroke:#112825;stroke-width:8}
+#line{stroke:#ffbd51;stroke-width:4.5}
+#cursor{fill:#fff;stroke:#bf541c;stroke-width:4}
+#immersion{margin:0;padding:0;inset:0;max-width:none;max-height:none;width:100vw;height:100dvh;border:none;background:#1a312e;color:white}
+#immersion canvas{position:absolute;touch-action:none;cursor:grab}
+#immersion canvas:active{cursor:grabbing}
+.scene-head,.walkPanel{position:absolute;left:0;right:0;display:flex;pointer-events:none}
+.scene-head{top:0;justify-content:space-between;align-items:flex-start;padding:var(--pad);background:linear-gradient(#091a21b8,transparent);padding-bottom:70px}
+.scene-head h2{font-size:clamp(25px,4vw,68px);text-shadow:0 2px 16px #13222477}
+.walkPanel{bottom:0;padding:20px 12px max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#071f23ae);flex-direction:column;align-items:center}
+.walkPanel div{pointer-events:auto;background:#102c2ce8;padding:8px;display:flex;gap:12px;align-items:center;border-radius:32px;width:min(580px,100%);border:1px solid #fff4}
+.walkPanel input{min-width:0;flex:1}
+.walkPanel p{font-size:13px;text-align:center;margin:10px 0;text-shadow:0 1px 4px black}
+#immersion button{pointer-events:auto;white-space:nowrap}
+#walk{background:#ffd08b;min-width:90px}
+#resetWalk{font-size:22px;width:44px;padding:0}
+@media(max-width:740px){
+ #actions button{padding-inline:4px;font-size:clamp(10px,3vw,13px)}
+ #visit{height:39px;margin-top:6px}
+ #immersion button{font-size:12px;padding:0 12px}
+ #walk{min-width:67px}
+ .walkPanel div{gap:5px}.walkPanel p{font-size:11px}
+ .scene-head h2{max-width:55vw}
+ #card{max-height:44dvh;overflow:auto}
+}
+@media(max-height:600px){#card{max-height:62dvh;overflow:auto}.walkPanel p{display:none}}
+
+#trail svg{touch-action:none;cursor:crosshair;background:linear-gradient(to right,transparent calc(var(--pos,0%) - 1px),#ffe7af var(--pos,0%),transparent calc(var(--pos,0%) + 1px))}
+#trace{fill-opacity:.54}
+.route-view #base{margin-top:58px}
+.route-view #base:after{top:auto;bottom:100%}
+.route-view #base:before{top:-20px}
+@media(max-width:740px){
+ .route-view #resolution,.route-view #bearing{display:none}
+ .route-view .pin{font-size:11px;padding:6px;max-width:100px;white-space:normal;text-align:center}
+ .route-view #summit{margin-left:-10px}
+ .route-view #modelNote{display:block}
+}

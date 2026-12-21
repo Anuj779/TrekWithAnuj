@@ -1,0 +1,23 @@
+# Local workspace and historical exports
+.openai/
+archive-before-original-map/
+retired-static-files/
+/*.png
+/*.jpg
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+# Local dependencies, data downloads and browser test output
+/tools/*
+!/tools/*.py
+!/tools/render/
+/tools/render/*
+!/tools/render/package.json
+!/tools/render/package-lock.json
+/tools/original_switch.py
+/tools/build_day_trekker.py
+/tools/layout_check.py
+/tools/type_check.py
+/tools/initiative_check.py

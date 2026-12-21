@@ -1,0 +1,60 @@
+Contains modified Copernicus Sentinel data 2025
+Scene S2B_43QCA_20251109_0_L2A, 9 November 2025, 05:43 UTC
+The site uses its own natural-colour composite of red, green and blue surface reflectance observations at 10 m resolution. Measurements were reprojected onto local Web Mercator grids, tone mapped and draped over elevation data. Colours and shadows are enhanced. No structures were synthesized. The view is historical, not live.
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_43QCA_20251109_0_L2A
+
+TrekWithAnuj · Terrain and artwork
+
+Terrain colours, directional shading, contour rendering, site graphics and interactive controls were made for this project. The landing landscape, trekker and intro use AI-generated artwork. The optional shaded relief layer is an elevation visualization. It does not depict actual wall footprints, buildings, vegetation or trails.
+
+Elevation
+SRTM and GMTED2010 terrain data courtesy of the U.S. Geological Survey. Terrain tiles compiled by Mapzen and distributed via the AWS Open Data Registry. The project resampled elevations into local grids, computed slopes and shaded relief and generated 50-metre contour lines.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+State overview
+Maharashtra outline projected from Natural Earth Admin 1, 1:50m.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Fort reference points
+Raigad and Rajgad · UNESCO World Heritage Centre, 1739-005 and 1739-006
+https://whc.unesco.org/en/list/1739/maps/
+Sinhagad · Geographic reference point
+https://en.wikipedia.org/wiki/Sinhagad
+https://pune.gov.in/en/tourist-place/sinhagad/
+
+The atlas links to elevation, village and itinerary references. Direct lines show geographic separation only. Use a verified route for navigation.
+Optional mapped features
+© OpenStreetMap contributors. The downloadable feature extract fort-features.geojson is available under the Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Source IDs are included in the extract. The site selects and categorizes ways and landmarks, then projects them onto the terrain. Solid gold marks the mapped Raigad wall. Dashed gold indicates mapped fort areas at Rajgad and Sinhagad. Light polygons show building or ruin footprints and dots indicate landmarks. These are community records, with incomplete coverage and no measured building heights.
+
+3D architectural interpretation
+The Models switch shows original procedural geometry registered to the OSM extract. The Raigad perimeter follows a mapped wall. Rajgad and Sinhagad area boundaries are not used to construct walls. Footprints and mapped gate points guide placement. Heights, widths, entrances, roof profiles, masonry, colours, gate orientations, shadows and market partitions are illustrative. No surveyed heights or architectural scans are available. This is not an archaeological record.
+
+The 3D interpretation includes small level gate landings, ground texture, court paving and stepped plinths. Turn Models off to see the underlying elevation grid.
+
+Gateway references and limits
+Raigad - Maharashtra Ahead, March 2020, p. 47. The two stated bastion heights (75 ft and 65 ft) guide the overall scale. Their assignment to left and right, widths and podium levels are interpretive. The gate axis follows the two connected path segments.
+https://dgipr.maharashtra.gov.in/sites/default/files/2020-07/MAhead-Mar2020.pdf#page=47
+Rajgad - Maharashtra Ahead, June 2015, p. 27. The Balekilla gateway is scaled to the published 6 m height. Ornament, adjoining walls and bastion dimensions are inferred.
+https://dgipr.maharashtra.gov.in/sites/default/files/2020-08/MAhead-JUN%202015.pdf#page=27
+Sinhagad - Joshi (2023), p. 643. The local data has a single point for Pune Gate and one for Kalyan Gate. Other gateways in the northern approach are not individually located here.
+https://heritageuniversityofkerala.com/Publications/P1/33_Joshi_PPJ_20230202.pdf#page=9
+
+Tan lines are selected OpenStreetMap walking paths within the central map window. Widths are exaggerated for readability. Blue polygons show mapped water extents, not current water levels. Coverage is incomplete. These layers are for exploration, not turn-by-turn navigation.
+
+Trek route segments
+© OpenStreetMap contributors, ODbL 1.0. Download the selected approach coordinates and original way IDs in ../../routes.js. Routes show connected portions of the mapped trail network. The start and end may differ from village, summit and full itinerary locations. Distances are projected horizontal lengths. Elevations are sampled from the local elevation grid. These traces do not establish access, trail conditions or safety.
+
+Gate walk-through
+Original illustrative Three.js scenes at the mapped gate points. The stairs, vegetation, local slopes and architectural details are artistic reconstructions. Surrounding slopes are derived from the elevation grid with local smoothing and reduced relief. Three.js is distributed under the MIT licence in ../../vendor/LICENSE.
+
+3D route terrain
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+GLO-30 surface heights reprojected from tile N18 E073 and sampled on a 401 by 401 mesh. The viewer applies directional hillshading. Surface heights may include vegetation and buildings. Satellite colour resolution remains 10 m.
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+Close route views use procedural grain to reduce perceived softness at magnification. It provides no additional observed surface features.

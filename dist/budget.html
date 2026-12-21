@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7f7"><title>Trek Budget — TrekWithAnuj</title><link rel="stylesheet" href="style.css?v=41"><link rel="preload" as="font" href="assets/fonts/dm-sans-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="assets/fonts/fraunces-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="typography.css?v=42"><link rel="stylesheet" href="layout.css?v=42"><script defer src="layout.js?v=48"></script><link rel="stylesheet" href="initiative.css?v=43"><link rel="stylesheet" href="polish.css?v=45"><link rel="stylesheet" href="interactions.css?v=48"></head><body class="budget-page"><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="./"><svg viewBox="0 0 62 44" aria-hidden="true"><circle cx="39" cy="13" r="11" fill="#ed832a"/><path fill="currentColor" d="M1 39 22 6l11 17 6-8 22 24H47L39 27l-6 8-11-17L10 39Z"/><path fill="currentColor" d="M15 39l7-12 8 12Z"/></svg><span>TrekWithAnuj</span></a><button type="button" class="menu" aria-controls="navigation" aria-expanded="false">Menu <i></i></button><nav id="navigation" aria-label="Main navigation"><a href="./?v=48">Home</a><a href="atlas.html?v=48">Fort Atlas</a><a aria-current="page" href="budget.html?v=48">Trek Budget</a><a href="./#mission">Our mission</a><a id="mapNav" href="map.html?v=48">Trail map <span aria-hidden="true">↗</span></a></nav></header><main id="main" class="costs">
+<div class="eyeline">MAHARASHTRA &nbsp; / &nbsp; TRAVEL COSTS</div>
+<h1>Trek budget</h1>
+<p class="lead">Estimate the round trip from your doorstep to the base village.</p>
+<div class="cost-grid"><a class="mobile-cost" href="#estimate"><span id="miniCost"></span> Breakdown ↓</a>
+<form id="budget">
+<div class="cost-row">
+<label>Starting location<input id="origin" list="cities" autocomplete="off" value="Pune" required placeholder="Enter city or town" maxlength="65"></label>
+<datalist id="cities"></datalist>
+<label>Destination<select id="fort"></select></label>
+</div>
+<div class="cost-row">
+<label>One-way road distance (km)<input id="road" aria-describedby="distanceNote" type="number" min="0" max="10000" step="any" required></label>
+<label>Travellers<input id="people" type="number" value="2" min="1" max="100" required></label>
+</div>
+<p class="help" id="distanceNote"></p>
+<fieldset><legend>How will you travel?</legend><p class="comparison-note">Compare the full trip cost per person for each option.</p><div class="modes">
+<label><input type="radio" name="mode" value="bus" checked><span><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="16" rx="3"/><path d="M4 12h16M8 19v2m8-2v2M8 8h8M8 15h.2M16 15h.2"/></svg>Bus / train<small></small></span></label>
+<label><input type="radio" name="mode" value="bike"><span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="16" r="3.5"/><circle cx="19" cy="16" r="3.5"/><path d="m5 16 4-6h7m-9 0 4 6 5-6m-3-5h2l4 11M5 9h3"/></svg>Motorbike<small></small></span></label>
+<label><input type="radio" name="mode" value="car"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12 6 5h12l3 7v6H3Zm0 0h18M6 18v2m12-2v2M6 15h2m8 0h2"/></svg>Own car<small></small></span></label>
+<label><input type="radio" name="mode" value="cab"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12 6 6h12l3 6v6H3Zm0 0h18M6 18v2m12-2v2M6 15h2m8 0h2M9 6V3h6v3"/></svg>Taxi<small></small></span></label>
+</div></fieldset>
+<fieldset><legend>Comfort level</legend><div class="modes">
+<label><input type="radio" name="level" value="basic"><span>Basic<small></small></span></label>
+<label><input type="radio" name="level" value="regular" checked><span>Standard<small></small></span></label>
+<label><input type="radio" name="level" value="plus"><span>Comfort<small></small></span></label>
+</div></fieldset>
+<p class="help" id="allowance"></p>
+<details id="rates"><summary>Adjust costs and overnight stays</summary>
+<div class="cost-row">
+<label><span id="rateName">Travel rate</span><input id="rate" type="number" step="any" required min="0" max="1000"></label>
+<label>Nights<input id="nights" type="number" min="0" max="30" required></label>
+<label>Food per person / day (₹)<input id="food" type="number" min="0" max="100000" required></label>
+<label>Stay per person / night (₹)<input id="stay" type="number" min="0" max="100000" required></label>
+<label>Other group costs (₹)<input id="extra" type="number" min="0" max="1000000" value="0" required></label>
+</div><p class="help">Include any tolls, parking, guides or entry fees in other costs.</p>
+</details>
+</form>
+<aside id="estimate" class="estimate" aria-label="Trip cost estimate">
+<div class="cost-hero"><a id="mapLink">Trail map ↗</a><div id="baseTrip"></div><h2 id="nameTrip"></h2></div>
+<div class="breakdown">
+<div class="price" aria-live="polite"><span>Estimated per person</span><strong id="each">—</strong><small id="tripText"></small></div>
+<div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<dl><div><dt>Return travel</dt><dd id="fare"></dd></div><div><dt>Food</dt><dd id="meals"></dd></div><div><dt>Accommodation</dt><dd id="rooms"></dd></div><div><dt>Other costs</dt><dd id="other"></dd></div><div><dt>Group total</dt><dd id="total"></dd></div></dl>
+<p class="help">Sample rates only. Check actual fares and local charges before travel. Group registration is closed.</p>
+<button type="button" id="copyBudget">Copy estimate</button><p id="copyStatus" role="status"></p><textarea hidden id="manual" aria-label="Budget to copy" readonly rows="6"></textarea>
+</div></aside>
+</div></main><footer class="site-foot"><div><a class="brand" href="./"><svg viewBox="0 0 62 44" aria-hidden="true"><circle cx="39" cy="13" r="11" fill="#ed832a"/><path fill="currentColor" d="M1 39 22 6l11 17 6-8 22 24H47L39 27l-6 8-11-17L10 39Z"/><path fill="currentColor" d="M15 39l7-12 8 12Z"/></svg><span>TrekWithAnuj</span></a><span lang="mr">चला, सह्याद्री फिरूया.</span></div><nav aria-label="Resources"><a href="./#mission">Our mission</a><a href="./#first">First trek guide</a><a href="atlas.html?v=48">Fort Atlas</a><a href="budget.html?v=48">Trek Budget</a><a href="https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php">IMD weather warnings ↗</a></nav></footer><script src="destinations.js?v=41"></script><script src="guide.js?v=41"></script><script src="budget.js?v=48"></script></body></html>

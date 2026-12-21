@@ -1,0 +1,91 @@
+#visit,#approach{display:inline-flex;align-items:center;justify-content:space-between;width:calc(50% - 4px);padding:0 14px;margin-top:10px;border-radius:10px;vertical-align:middle}
+#visit{margin-right:8px}
+#approach{background:#e6f4ed;color:#153932}
+#approach:after{content:"";width:20px;height:20px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23153932' stroke-width='2'%3E%3Ccircle cx='5' cy='18' r='3'/%3E%3Ccircle cx='19' cy='6' r='3'/%3E%3Cpath d='M8 18h10a3 3 0 0 0 0-6H6a3 3 0 0 1 0-6h10'/%3E%3C/svg%3E")}
+#approach:hover,#visit:hover{background:#ffe0a5}
+#playback{display:flex;gap:8px;margin-top:8px}
+#playback button{font-size:13px;padding:0 12px;height:42px;white-space:nowrap}
+#cinematic{flex:1;background:#ffd290}
+#playRoute{min-width:74px}
+#speed{min-width:56px;background:#ffffff1a;color:white}
+#speed:hover{background:#ffffff38}
+.route-view #approach{width:100%;margin:8px 0 0;height:37px;border:1px solid #ffffff38;background:transparent;color:white;justify-content:center}
+.route-view #approach:after{display:none}
+.route-view #approach:hover{background:#ffffff17}
+.route-view #actions,.route-view #hint,.route-view #info{display:none}
+#routeTitle{font-size:14px;color:#d5ece5;margin-bottom:4px}
+#distance{font-weight:650}
+#edge{stroke:#0e292b;stroke-width:8}
+#line{stroke:#f5f3df;stroke-width:4}
+#travelled{stroke:#ffaf38;stroke-width:5;stroke-linecap:round}
+#cursor{fill:#ffac30;stroke:white;stroke-width:3}
+#halo{fill:#ffac304d;stroke:#ffce88;stroke-width:1}
+#filmHead{position:fixed;inset:0 0 auto;display:flex;align-items:start;justify-content:space-between;background:linear-gradient(#081c22bb,transparent);padding:var(--pad) var(--pad) 52px;pointer-events:none}
+#filmHead button{pointer-events:auto}
+#filmHead h2{text-shadow:0 2px 10px #0a191b66}
+.cinema :is(#top,#resolution,#tools,#bearing,#card h1,#planTrek,#district,#approach,#modelNote,.pin){display:none!important}
+.cinema #card{left:50%;transform:translateX(-50%);bottom:36px;right:auto;width:min(580px,94vw);max-width:none;max-height:none;padding:14px 22px;border-radius:20px;background:#092826ee}
+.cinema #trail{margin:0}
+.cinema #routeTitle{float:right;font-size:12px}
+.cinema #scene{cursor:default}
+.cinema #trail svg{height:30px}
+.cinema #actions{display:none}
+@media(max-width:740px){
+ #visit,#approach{font-size:12px;padding:0 9px;height:39px;margin-top:6px}
+ #playback button{height:39px;padding:0 7px;font-size:12px}
+ #playRoute{min-width:60px}#speed{min-width:46px}
+ .route-view #card{max-height:43dvh;padding:10px 14px}
+ .route-view #district,.route-view #planTrek{display:none}
+ .route-view #card h1{font-size:23px;margin:0}
+ .route-view #trail{margin-top:6px}
+ .route-view #trail svg{height:30px}
+ .cinema #card{bottom:45px;padding:12px}
+ .cinema #routeTitle{float:none}
+ #filmHead small{font-size:9px}#filmHead h2{font-size:28px}
+ #leaveFilm{font-size:12px;padding:0 12px}
+}
+@media(max-height:560px){
+ .route-view #card{max-height:70dvh}
+ .cinema #routeTitle,.cinema #trail svg{display:none}
+ .cinema #card{display:flex;align-items:center;gap:12px;bottom:23px;padding:8px 14px;width:min(670px,96vw)}
+ .cinema #trail{flex:1}.cinema #playback{margin:0}
+}
+
+@media(max-width:740px){
+ .route-view #tools{display:none}
+ .route-view #base{margin-top:50px}
+ .route-view #summit{margin-left:0}
+ #card #visit,#card #approach{width:calc(50% - 6px)}
+ .route-view #card #approach{width:100%}
+}
+@media(max-width:375px){
+ #district{font-size:9px;letter-spacing:.05em}
+ #card #visit,#card #approach{font-size:11px}
+}
+
+.route-view.southbound #base{margin-top:0}
+.route-view.southbound #base:after{top:100%;bottom:auto}
+.route-view.southbound #base:before{top:calc(100% + 11px)}
+.route-view.southbound #summit{margin-top:55px}
+.route-view.southbound #summit:after{top:auto;bottom:100%}
+.route-view.southbound #summit:before{top:-20px}
+
+.route-view #paths{filter:drop-shadow(0 1px 2px #08170e99)}
+#edge{stroke:#14251fdb;stroke-width:7}
+#line{stroke:#fffce9;stroke-width:3.6}
+#travelled{stroke:#ffae37;stroke-width:4.5}
+.route-view #card{background:#0d2928f5}
+.route-view #distance{font-variant-numeric:tabular-nums}
+.route-view #routeTitle{color:#d5e3db;font-weight:500}
+.route-view #trace{fill:#65b6a4;stroke:#b1ebd9}
+.route-view:not(.cinema) #playback{gap:7px}
+.route-view #card #approach{height:34px}
+@media(max-width:740px){
+ .route-view:not(.cinema) #card h1{font-size:21px}
+ .route-view:not(.cinema) #card #approach{position:absolute;right:12px;top:8px;width:auto;margin:0;padding:0 11px;height:30px}
+ .route-view:not(.cinema) #modelNote{font-size:10px;letter-spacing:0;margin-top:7px}
+ .route-view:not(.cinema) #trail{margin-top:10px}
+ .route-view #card{border-radius:16px}
+ .route-view .pin{white-space:nowrap;max-width:none}
+ #travelled{stroke-width:3.6}#line{stroke-width:3}#edge{stroke-width:5.8}
+}

@@ -1,0 +1,305 @@
+:root{--pine:#103c32;--marigold:#ffb345;--sand:#faf9f3;--space:max(6vw,calc((100vw - 1440px)/2))}
+body:is(.initiative,.atlas-page,.planner){--gutter:var(--space);--edge:var(--space);background:var(--sand);color:var(--pine);margin:0;font-family:system-ui,"Nirmala UI",sans-serif}
+body:is(.initiative,.atlas-page,.planner) header{position:relative;inset:auto;background:var(--sand);color:var(--pine);height:78px;padding-inline:var(--space);border:0;gap:16px}
+body header .brand,.site-foot .brand{display:flex;align-items:center;gap:10px;font-size:clamp(21px,1.75vw,29px);font-weight:750;letter-spacing:-.052em;white-space:nowrap}
+body header .brand svg,.site-foot .brand svg{width:46px}
+body header #navigation{gap:clamp(18px,2.4vw,44px)}
+body header #navigation a{font-size:15px;font-weight:600}
+body header #navigation a:after{background:#d96725}
+body header #navigation #mapNav{background:var(--pine);color:#fff;border-radius:8px;min-height:45px}
+body header #navigation #mapNav:hover,.finder button:hover{background:#245947}
+.site-foot{background:#0e362d;color:white;padding:48px var(--space);display:flex;align-items:start;justify-content:space-between;gap:30px;margin-top:32px}
+.site-foot [lang]{display:block;color:#dee7db;margin-top:10px}
+.site-foot nav{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap}
+.site-foot nav a{font-size:14px;font-weight:500}
+.site-foot nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.site-foot nav a:after{display:none}
+.invitation{display:flex;align-items:center;isolation:isolate;position:relative;min-height:clamp(555px,72svh,850px);overflow:hidden;color:white;padding:56px var(--space) 105px;background:#12382c}
+.invitation:before,.invitation:after{content:"";position:absolute;inset:0;z-index:-1}
+.invitation:before{background:url(assets/ridgeline.webp) center 56%/cover}
+.invitation:after{background:linear-gradient(90deg,rgba(3,30,26,.88),rgba(6,34,25,.52) 36%,transparent 73%),linear-gradient(0deg,#09261766,transparent 45%)}
+.eyeline{display:flex;align-items:center;font-weight:700;font-size:12px;letter-spacing:.16em;margin:0 0 22px;gap:14px}
+.eyeline:before{content:"";background:#e8792e;width:38px;height:3px}
+.invitation .eyeline:before,.first-image .eyeline:before{background:var(--marigold)}
+.welcome h1{font:740 clamp(78px,min(8.2vw,13svh),150px)/.96 system-ui;letter-spacing:-.065em;margin:0 0 24px -.04em}
+.welcome h1 span{color:var(--marigold)}
+.marathi{margin:0 0 32px;line-height:1.55;font-size:clamp(18px,1.55vw,26px)}
+.calls,.calls a,.action,.finder button{display:flex;align-items:center;gap:26px;font-weight:650}
+.calls a{gap:12px;min-height:48px}
+.calls a:last-child:hover{text-decoration:underline;text-underline-offset:6px}
+.calls .action{gap:24px;background:var(--marigold);color:#112f28;padding:0 24px;border-radius:8px;min-height:56px}
+.action span,.purpose a span{font-size:23px;transition:transform .25s}
+.action:hover span,.purpose a:hover span{transform:translateX(4px)}
+.finder{margin:-52px var(--space) 0;position:relative;display:grid;grid-template-columns:repeat(3,1fr) .8fr;align-items:center;padding:25px;background:white;border-radius:16px;box-shadow:0 14px 42px #102b2414,0 1px 3px #102b2412}
+.finder label{padding:0 26px;display:grid;grid-template-columns:24px 1fr;column-gap:14px;align-items:center;font-weight:550;color:#53685e;font-size:14px;min-width:0}
+.finder label+label{border-left:1px solid #d8e0da}
+.finder svg{width:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.finder label svg{color:#276351;grid-row:span 2}
+.finder select{font:650 17px system-ui;background:white;color:#15382f;border:0;cursor:pointer;min-width:0;padding:4px 0;margin-left:-4px}
+.finder button{background:var(--pine);color:white;justify-content:center;border:0;border-radius:9px;min-height:58px;gap:12px}
+.finder button:disabled{opacity:.55;cursor:default}
+.noMatch{text-align:center;margin:22px var(--space)}
+.noMatch button,#filters button{border:0;background:transparent;text-decoration:underline;font-weight:600}
+.purpose,.first{margin:0 var(--space);display:grid;grid-template-columns:1fr 1fr;gap:7vw;padding:clamp(64px,7vw,115px) 0;align-items:start}
+.initiative h2{font:675 clamp(34px,3.6vw,66px)/1.08 system-ui;letter-spacing:-.055em;margin:0;text-wrap:balance}
+.purpose div+div p,.questions p{font-size:clamp(16px,1.2vw,20px);color:#3f584f;margin:0 0 16px;line-height:1.7}
+.purpose a,.questions a{display:inline-flex;align-items:center;gap:12px;font-weight:650;text-decoration:underline;text-underline-offset:5px}
+.first{border-top:1px solid #cfdad1;align-items:stretch;padding-block:64px}
+.first-image{background:linear-gradient(0deg,#072922ed,transparent 85%),url(assets/sahyadri-arrival.webp) center/cover;color:white;display:flex;flex-direction:column;justify-content:end;padding:40px;border-radius:16px;min-height:340px}
+.questions details{margin:0;padding:20px 0;border-bottom:1px solid #cfdad1}
+.questions summary{display:flex;justify-content:space-between;gap:12px;align-items:center;cursor:pointer;font-size:clamp(18px,1.4vw,24px);letter-spacing:-.02em;font-weight:650}
+.questions summary:after{content:'+';font-size:24px;font-weight:400}
+.questions details[open] summary:after{content:'−'}
+.questions p{margin-top:16px}
+.atlas-page .panorama{height:clamp(185px,25svh,275px)}
+.atlas-page .atlas-title h1{font-size:clamp(52px,5.5vw,94px)}
+.atlas-page .explorer .launch,.atlas-page .quick a,.planner .primary,.journal #log{border-radius:9px}
+.atlas-page .explorer .launch{background:var(--marigold)}
+#filters:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;background:#e5eee5;padding:14px 20px;margin-bottom:18px;border-radius:10px;font-size:15px;gap:12px}
+.empty-index :is(.preview,.quick,.record,.credits){display:none!important}
+.empty-index .explorer{display:block}
+.atlas-page #empty{padding:20px}
+.atlas-page .explorer #fortList button{max-height:150px}
+.planner .intro p{color:#52695d;line-height:1.55;margin:14px 0 0}
+.planner .workspace{background:white;box-shadow:0 10px 36px #12392d0b;border:1px solid #dbe1d9;border-radius:20px;padding:14px;gap:3vw}
+.planner #settings{padding:14px 18px 14px 0}
+.prepared{margin-top:32px;background:#e4ede4;display:flex;align-items:center;gap:22px;padding:24px;border-radius:12px;font-size:15px;line-height:1.55}
+.prepared a{margin-left:auto;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+#trailFact{margin:8px 0 0;color:#ffdfac;font-size:13px}
+#card #approach{background:var(--marigold);color:#162f28}
+#card #visit{background:#e7efe7;color:var(--pine)}
+.route-view #trailFact,.folded #card #info{display:none}
+body.route-view #card #approach{color:white;background:#ffffff1a}
+@media(prefers-reduced-motion:no-preference){
+ .welcome,.finder{animation:enterTrail .65s ease-out backwards}
+ .finder{animation-delay:.12s}
+ @keyframes enterTrail{from{opacity:0;transform:translateY(14px)}}
+}
+@media(max-width:1050px){
+ .finder{padding:20px 14px}
+ .finder label{padding-inline:14px;column-gap:7px}
+ .finder select{font-size:16px}
+ .site-foot{flex-direction:column}
+ .site-foot nav{margin:0}
+}
+@media(max-width:920px){
+ :root{--space:5vw}
+ body header #navigation{gap:12px}
+ body header #navigation a{font-size:14px}
+ body header .brand svg{width:32px}
+ .finder label{display:block;padding:0 10px}
+ .finder label svg{display:none}
+ .finder select{display:block;width:100%;min-height:32px}
+ .prepared{align-items:start;flex-direction:column;gap:8px}
+ .prepared a{margin:0}
+ .planner #settings{padding:8px}
+}
+@media(max-width:800px){
+ body:is(.initiative,.atlas-page,.planner) header{height:64px}
+ body header #navigation{gap:0}
+ .purpose,.first{grid-template-columns:100%;gap:24px;padding:42px 0}
+ .first-image{min-height:235px;padding:24px}
+ .invitation{min-height:540px}
+ .finder{grid-template-columns:1fr 1fr;gap:16px;padding:20px}
+ .finder label+label{border:0}
+ .finder label{padding:0}
+ .finder button{min-height:52px}
+ .site-foot nav{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ .site-foot nav a:last-child{grid-column:span 2}
+ .site-foot{padding-block:36px}
+}
+@media(max-width:600px){
+ .invitation{min-height:clamp(460px,62svh,610px);padding:46px var(--space) 94px;align-items:flex-start}
+ .invitation:before{background-position:75% center}
+ .invitation:after{background:linear-gradient(110deg,#071f1ce0,#102f2480 52%,transparent 90%)}
+ .welcome h1{font-size:clamp(53px,15.5vw,86px);margin-bottom:18px}
+ .eyeline{font-size:10px;letter-spacing:.11em;gap:9px;margin-bottom:16px}
+ .eyeline:before{width:22px}
+ .marathi{font-size:16px;max-width:300px;margin-bottom:24px}
+ .calls{flex-direction:column;align-items:start;gap:0;font-size:15px}
+ .calls .action{min-height:48px;padding-inline:18px}
+ .calls a:last-child{text-shadow:0 1px 5px #102d26}
+ .finder{padding:16px 14px;gap:14px 10px;margin-top:-54px}
+ .finder label{font-size:13px}
+ .finder select{border-bottom:1px solid #cedbd1;margin-left:0;min-height:38px;font-size:15px}
+ .finder button{gap:6px;font-size:14px}
+ .finder button svg{width:17px}
+ .planner .workspace{padding:8px}
+ .planner .sunscape{min-height:275px;padding:14px}
+ .planner #settings{padding:5px}
+ .planner #settings .pair{gap:6px}
+ .planner #settings input,.planner #settings select{padding-inline:5px}
+ .planner #settings .pair>*{max-width:100%}
+ #trailFact{font-size:11px}
+}
+.plan-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.planner #settings .plan-buttons button{flex:1;min-width:132px;padding:10px 6px;min-height:48px;justify-content:center;border-radius:9px;font-size:14px;margin:0}
+#copyPlan{border:1px solid #b4c6bd;background:#f4f7f1;color:var(--pine);font-weight:650}
+#copyPlan:hover{background:#e5ebe2}
+#copyResult{font-size:14px;line-height:1.5}
+#copyResult:empty{display:none}
+#planText{width:100%;font-size:15px}
+@media(max-width:365px){
+ .plan-buttons{flex-direction:column}
+ .planner #settings .plan-buttons button{flex:auto}
+ .finder{padding-inline:10px;gap:12px 6px}
+ .finder select{font-size:14px}
+}
+@media(max-width:800px){
+ .site-foot nav a{min-height:36px}
+ body header #navigation a{font-size:16px}
+}
+@media(max-width:740px){
+ .initiative .purpose h2{font-size:clamp(26px,7.6vw,42px);text-wrap:initial}
+}
+
+/* One type scale for navigation, editorial reading and field data. */
+@font-face{font-family:"DM Sans";src:url(assets/fonts/dm-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Trail Serif";src:url(assets/fonts/fraunces-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Trail Serif";src:url(assets/fonts/fraunces-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Noto Devanagari";src:url(assets/fonts/noto-sans-devanagari-devanagari-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--editorial:"Trail Serif",Georgia,serif;--space:max(6.5vw,calc((100vw - 1360px)/2));--sand:#f8f7f1;--pine:#113c33;--marigold:#f6bd6a}
+body{font-synthesis:none;-webkit-font-smoothing:antialiased}
+body [lang=mr]{font-family:"Noto Devanagari",sans-serif;letter-spacing:0;line-height:1.65}
+body:is(.initiative,.atlas-page,.planner) :is(h1,h2,h3),body .preview #readoutName,body .welcome h1 em{
+ font-family:var(--editorial)!important;font-weight:470;letter-spacing:-.044em;line-height:1.08
+}
+body header .brand,.site-foot .brand{font-size:24px;letter-spacing:-.046em;font-weight:710;gap:10px}
+body header .brand svg,.site-foot .brand svg{width:42px}
+body header #navigation a{font-size:15px;font-weight:560;letter-spacing:-.01em}
+body header #navigation #mapNav{border-radius:6px;display:flex;gap:15px;align-items:center;min-height:43px}
+body header #navigation #mapNav span{font-size:18px;line-height:1}
+body:is(.initiative,.atlas-page) header{position:absolute;inset:0 0 auto;background:transparent;color:white;border-bottom:1px solid #ffffff47}
+body:is(.initiative,.atlas-page) header #mapNav{background:#fffefa;color:#12392e}
+body:is(.initiative,.atlas-page) header #mapNav:hover{background:#ffdfaa}
+body:is(.initiative,.atlas-page) header #navigation a:after{background:var(--marigold)}
+body .eyeline,body .chapter,body .atlas-title .chapter{font:650 11px/1.55 var(--display);letter-spacing:.17em}
+.eyeline:before{width:32px;height:2px}
+.invitation{padding-block:clamp(138px,18svh,210px) clamp(120px,15svh,175px);min-height:clamp(645px,83svh,930px)}
+.invitation:after{background:linear-gradient(180deg,#071f25a8,transparent 32%),linear-gradient(90deg,#061f1dec,#0927217d 40%,transparent 76%),linear-gradient(0deg,#081f1e80,transparent 44%)}
+body .welcome h1{font-size:clamp(90px,min(8.7vw,14svh),148px);line-height:.99;font-weight:450;letter-spacing:-.055em;margin:0 0 22px -.035em}
+body .welcome h1 em{font-style:italic;font-weight:410;line-height:1;color:#ffe2ac}
+.welcome .marathi{font-weight:420;font-size:clamp(18px,1.42vw,24px);color:#fffdf5;margin:0 0 28px}
+.calls{gap:30px}
+.calls a{font-size:16px;letter-spacing:-.012em;font-weight:590}
+.calls .action,.finder button,.atlas-page .explorer .launch,.atlas-page .quick a,.journal #log,.planner #settings .plan-buttons button{border-radius:6px}
+.calls .action{min-height:54px;padding-inline:26px;background:#f8bf70;color:#132e25;transition:background .25s}
+.calls .action:hover{background:#ffd59c}
+.calls a:last-child{border-bottom:1px solid #ffffff80;min-height:36px;font-size:15px}
+.calls a:last-child:hover{text-decoration:none;border-color:white}
+.finder{padding:26px 28px 26px 8px;border-radius:10px;box-shadow:0 16px 48px #1b332b12,0 1px 3px #102b2412;margin-top:-56px;grid-template-columns:repeat(3,minmax(0,1fr)) .8fr}
+.finder label{font-size:13px;font-weight:540;color:#51655d;letter-spacing:0;column-gap:16px;padding-inline:clamp(18px,2.6vw,48px)}
+.finder label svg{stroke-width:1.6;width:24px}
+.finder select{font-size:17px;font-weight:630;letter-spacing:-.018em;line-height:1.35;min-height:32px}
+.finder button{font-size:16px;font-weight:610;min-height:60px}
+.initiative h2{font-size:clamp(42px,4.2vw,68px)}
+.purpose,.first{grid-template-columns:1fr 1.08fr;gap:8vw;padding:clamp(72px,7vw,110px) 0}
+.purpose div+div p,.questions p{font-size:clamp(16px,1.2vw,19px);line-height:1.7;color:#334e47;max-width:60ch}
+.purpose div+div .notice{font-size:14px;line-height:1.55;margin:24px 0 0;padding:14px 0 0;border-top:1px solid #cdd8d1;font-weight:530}
+.purpose a,.questions a{font-size:15px;font-weight:620;text-decoration-thickness:1px}
+.first-image{border-radius:8px}
+.questions summary{font-weight:590;letter-spacing:-.016em;font-size:clamp(17px,1.35vw,22px)}
+.questions details:first-child{padding-top:0}
+.site-foot{margin-top:0}
+.site-foot nav a{font-weight:490}
+body.atlas-page .panorama{height:clamp(282px,35svh,365px);padding-bottom:38px}
+.panorama:after{background:linear-gradient(180deg,#051f23bd,transparent 68%,#0a231f70),linear-gradient(90deg,#071e22b5,transparent 80%)}
+body.atlas-page .atlas-title h1,body.planner .trip .intro h1{font-size:clamp(60px,5.5vw,88px);line-height:1.04;letter-spacing:-.05em;font-weight:455}
+body .atlas-bar h2,body .record .guide h3,body .journal-head h3,.planner .trip h3{font-size:clamp(32px,2.8vw,48px);line-height:1.14}
+.atlas-bar{margin:34px 0 22px}
+.explorer #fortList button.fort-choice,.explorer .atlas-picker .search,.explorer .map-shell.preview,.record .profile{border-radius:8px}
+.explorer #fortList .fort-choice strong{font-weight:620;letter-spacing:-.025em}
+.explorer .fort-choice small{font-size:14px;line-height:1.4}
+.explorer #fortList button.fort-choice{gap:14px;padding-inline:16px}
+.explorer .map-readout #readoutName{font-size:clamp(36px,3.5vw,58px);font-weight:470}
+.atlas-page #facts{font-weight:610;letter-spacing:-.014em}
+.atlas-page #facts small{font-size:14px;line-height:1.45}
+.atlas-page .record .guide .fine,.planner :is(.fine,.subline){font-size:14px;line-height:1.65}
+.atlas-page .credits{font-size:12px}
+body.planner .trip{max-width:none;padding-block:clamp(38px,5vw,76px) 80px}
+.planner header{border-bottom:1px solid #14352a24!important}
+.planner .intro p{font-size:17px;margin-top:12px}
+.planner .workspace{border-radius:14px}
+.planner .sunscape{border-radius:9px}
+.planner #destination{font-size:clamp(48px,4.6vw,78px)}
+.planner label,.planner .dayline{font-size:14px}
+.planner #options b{font-size:19px;letter-spacing:-.02em;font-weight:620}
+.planner #options button{font-weight:540}
+.planner .subline{gap:12px}
+.planner .prepared{border-radius:8px;line-height:1.6}
+#card h1,#filmHead h2,.scene-head h2{font-weight:600;letter-spacing:-.033em}
+#card button,#card select,#top>*{font-weight:600}
+#trailFact,#card #info,.trip #summary,#facts,.dayline{font-variant-numeric:tabular-nums}
+#card #info,#trailFact{line-height:1.45}
+#card #district{font-weight:650;letter-spacing:.14em}
+@media(max-width:1050px){
+ :root{--space:5vw}
+ .finder{padding:20px 16px;margin-top:-50px}
+ .finder label{padding-inline:14px;column-gap:10px}
+ .finder select{font-size:16px}
+ .explorer #fortList button.fort-choice{padding-inline:10px;gap:10px}
+ .explorer .fort-choice small{font-size:13px}
+ body header .brand{font-size:21px}
+ body header #navigation{gap:18px}
+}
+@media(max-width:800px){
+ body header #navigation{color:var(--pine);gap:0}
+ body:is(.initiative,.atlas-page) header #navigation #mapNav{background:var(--pine);color:white}
+ .invitation{min-height:580px;padding:122px var(--space) 114px}
+ body .welcome h1{font-size:clamp(62px,12vw,88px)}
+ .finder{grid-template-columns:1fr 1fr;gap:16px 22px;padding:20px}
+ .finder label{padding:0}
+ .purpose,.first{grid-template-columns:100%;padding:50px 0;gap:28px}
+ .initiative h2{font-size:clamp(38px,7.6vw,50px)}
+ .explorer #fortList button.fort-choice{padding:9px 2px;gap:4px}
+ .atlas-bar{margin:20px 0 14px}
+ body .atlas-bar h2,body .record .guide h3,.planner .trip h3{font-size:30px}
+ .planner .intro p{font-size:16px}
+ .planner #options b{font-size:16px}
+ body.planner .trip{padding-block:32px 52px}
+ .planner #destination{font-size:44px}
+}
+@media(max-width:600px){
+ .invitation{padding:112px var(--space) 105px;min-height:clamp(520px,68svh,620px)}
+ .invitation:before{background-position:74% center}
+ .invitation:after{background:linear-gradient(#071e21ae,transparent 36%),linear-gradient(104deg,#082522dd,#081e1d65 70%,transparent)}
+ body .welcome h1{font-size:clamp(54px,15.7vw,82px);margin-bottom:18px}
+ body .eyeline,body .atlas-title .chapter{font-size:10px;letter-spacing:.13em}
+ .welcome .marathi{font-size:16px;text-wrap:balance;margin-bottom:22px}
+ .calls{gap:14px;align-items:center;flex-direction:row;flex-wrap:wrap}
+ .calls a:last-child{font-size:14px;gap:6px}
+ .calls .action{min-height:48px;font-size:15px;gap:10px;padding-inline:16px}
+ .finder{gap:12px 16px;padding:16px}
+ .finder select{font-size:16px;min-height:40px}
+ .finder button{min-height:50px;font-size:15px}
+ body.atlas-page .panorama{height:232px;padding-bottom:24px}
+ body.atlas-page .atlas-title h1,body.planner .trip .intro h1{font-size:clamp(42px,11.5vw,60px)}
+ body .atlas-bar h2{font-size:clamp(23px,6vw,32px)}
+ .atlas-page .credits{text-align:left}
+ .explorer .map-readout #readoutName{font-size:33px}
+ .planner #destination{font-size:clamp(32px,9vw,44px)}
+ .planner .trip .row{gap:10px}
+ .planner .trip .sort select{font-size:13px}
+ .planner .subline{gap:5px}
+}
+@media(max-width:360px){
+ .finder{padding:14px 10px;gap:12px 8px}
+ .finder select,.finder button{font-size:14px}
+ .calls{gap:10px}
+ .calls .action{padding-inline:12px;font-size:14px}
+ .calls a:last-child{font-size:13px}
+ .planner .trip h3{font-size:25px}
+}
+body :is(button,input,textarea,select){font-family:var(--display)!important}
+body:not(.initiative,.atlas-page,.planner) :is(h1,h2,h3){font-family:var(--display)}
+body .welcome h1 em{font-style:italic!important}
+body:is(.initiative,.atlas-page) header #navigation #mapNav{background:#fffdf4;color:#153e34}
+@media(max-width:800px){
+ body:is(.initiative,.atlas-page) header #navigation #mapNav{background:var(--pine);color:white}
+ body header .brand{font-size:20px}
+}
+@media(max-width:600px){
+ .calls a:last-child{background:#0e2f26aa;border:0;padding:0 10px;border-radius:5px;min-height:46px}
+ .calls{gap:10px}
+}
+body:is(.initiative,.atlas-page,.planner){font-family:var(--display)}

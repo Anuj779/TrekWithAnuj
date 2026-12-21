@@ -1,0 +1,64 @@
+.trip{max-width:1640px;margin:auto;padding:clamp(28px,4vw,68px) var(--gutter);--line:#16363b29;--green:#19483f;accent-color:var(--green)}
+.trip h1,.trip h2,.trip h3{font-weight:650;letter-spacing:-.06em;line-height:1.04;margin:0}
+.trip h1{font-size:clamp(42px,5vw,84px);margin-top:12px}
+.trip h3{font-size:clamp(30px,3.2vw,54px)}
+.intro,.trip .row,.caption,.subline,.dayline,#items>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.intro{align-items:end;margin-bottom:32px}
+.intro a,.fine a,#clear{font-weight:600;text-decoration:underline;text-underline-offset:5px;color:var(--green)}
+.intro a{padding-bottom:6px}
+.workspace,.pack{display:grid;grid-template-columns:1.42fr minmax(350px,1fr);gap:clamp(28px,4.2vw,78px);scroll-margin-top:26px}
+.sunscape{position:relative;isolation:isolate;overflow:hidden;color:white;background:#193634;border-radius:18px;min-height:465px;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,2.6vw,46px)}
+.sky,.sunscape:before,.sunscape:after{content:"";position:absolute;inset:0;z-index:-1}
+.sky{background:url(assets/sahyadri-arrival.webp) center/cover;filter:brightness(var(--brightness));z-index:-3}
+.sunscape:before{background:linear-gradient(#e37f43ad,#ffb14542,transparent);opacity:var(--warm);z-index:-2}
+.sunscape:after{background:linear-gradient(#10242798,transparent 24%,transparent 45%,#071e20ef)}
+.sunscape>svg{position:absolute;left:0;top:12%;width:100%;height:51%;fill:none;stroke:#ffffffad;stroke-width:1.3;stroke-dasharray:4 6;pointer-events:none}
+#litArc{stroke:#ffda88;stroke-width:2}
+#sun{position:absolute;left:var(--left);top:calc(12% + var(--top)*.51);translate:-50% -50%;background:#fffbd9;border-radius:50%;width:21px;height:21px;box-shadow:0 0 20px 7px #ffce68b8,0 0 60px 30px #ffcc5744}
+.caption span{letter-spacing:.13em;font-weight:650;font-size:11px}
+.caption a{border:1px solid #ffffff99;border-radius:24px;padding:10px 16px;font-weight:600;font-size:14px;background:#152f3575}
+.caption a:hover{background:#173842}
+.landscapeTitle p{margin:0 0 8px}
+.trip h2{font-size:clamp(44px,5vw,86px);margin-bottom:14px}
+#summary{white-space:pre-wrap;font-size:14px;font-weight:550}
+#settings{display:grid;gap:17px;align-content:center}
+.trip label,.dayline{font-weight:600;font-size:14px;min-width:0}
+.trip select,.trip input:not([type=range],[type=checkbox]){display:block;font:500 16px system-ui;color:var(--ink);padding:0 12px;border:1px solid #193b403d;background:white;border-radius:9px;height:46px;margin-top:7px;width:100%;min-width:0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dayline{font-weight:400;font-size:13px}
+#clock{width:100%;margin:-10px 0 0;cursor:ew-resize;accent-color:#ad502b;height:24px}
+#finish{border-top:1px solid var(--line);padding-top:14px;color:var(--green)}
+#finish.late{color:#9c421c}
+#finish small,#options small{display:block;margin-top:4px;font-weight:400}
+.trip .primary{border:0;justify-content:space-between}
+.subline,.fine{font-size:13px;color:#506568;margin:16px 0}
+#compare,.pack{margin-top:clamp(56px,7vw,115px);scroll-margin-top:22px}
+.trip .row{margin-bottom:22px}
+.trip .sort{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.trip .sort select{margin:0;width:auto;font-size:14px}
+#options button{display:grid;grid-template-columns:1.6fr 1.1fr repeat(4,1fr) 26px;width:100%;align-items:center;gap:12px;padding:20px 18px;border:none;background:transparent;text-align:left;border-top:1px solid var(--line);font-weight:550;transition:background .2s}
+#options button:hover{background:#edf0e9}
+#options [aria-pressed=true]{background:#e0ebe3}
+#options svg{width:90%;max-width:124px;fill:#72998c}
+#options small{color:#54696b;font-size:13px}
+#options b{font-size:20px}
+.pack{grid-template-columns:1fr 1.5fr;border-top:1px solid var(--line);padding-top:40px}
+.pack h3{margin:16px 0}
+progress{width:min(260px,100%);height:10px}
+#items label{display:flex;gap:12px;align-items:center;min-height:48px;cursor:pointer;font-weight:500;flex:1;overflow-wrap:anywhere;font-size:16px}
+#items input{width:20px;height:20px;flex:none}
+#items label:has(:checked){text-decoration:line-through;color:#59706d}
+#items>div{border-bottom:1px solid var(--line)}
+.pack button{border:0;background:none;min-height:44px;min-width:44px;font-weight:600}
+#addItem{display:flex;gap:12px;margin:20px 0 4px}
+#addItem button{background:var(--green);color:white;border-radius:10px;min-width:90px}
+#addItem input{margin:0}
+@media(prefers-reduced-motion:no-preference){.workspace{animation:rise .55s both}.sky{animation:approach 1s ease-out both}@keyframes approach{from{transform:scale(1.07)}}}
+@media(max-width:880px){
+.workspace,.pack{grid-template-columns:100%;gap:24px}.sunscape{min-height:clamp(305px,56vw,420px)}
+.subline{display:grid}.intro{display:block;margin-bottom:20px}.intro a{display:inline-block;margin-top:14px;font-size:14px}
+#options button{grid-template-columns:repeat(4,1fr);padding:15px 8px;font-size:13px;gap:14px 4px}
+#options span:first-child{grid-column:span 2}#options button>b{grid-area:1/4;justify-self:end}#options small{font-size:11px}
+.trip .sort{font-size:0;gap:0}.trip .sort select{padding:4px;font-size:13px}
+.trip .chapter{font-size:10px}.trip .row{flex-wrap:wrap}#summary{font-size:13px;white-space:normal}
+}
